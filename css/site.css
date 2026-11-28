@@ -204,7 +204,7 @@ figcaption{color:var(--muted);font-size:13px;line-height:1.5;margin-top:18px}
 .game-section{padding-top:48px}
 .game-mount{position:relative;margin-top:28px;min-width:0;min-height:max(560px,min(76vh,780px))}
 .game-placeholder{position:absolute;top:0;left:0;font-size:17px;color:var(--muted);padding-block:24px}
-.game-mount iframe{display:block;width:100%;height:min(76vh,780px);min-height:560px;border:0;background:#fff}
+.game-mount iframe{display:block;width:100%;height:min(76vh,780px);min-height:560px;border:0;background:#0b1a2b}
 .game-mount iframe:not([data-ready="true"]){visibility:hidden}
 .game-mount iframe[data-ready="true"]{animation:first-paint-reveal .2s ease}
 .citation{position:relative;z-index:1;padding-block:64px}

@@ -1,5 +1,5 @@
-import { createCollapse } from "./nearterm-collapse.js?v=e39702f978afab47";
-import { createEcho } from "./nearterm-echo.js?v=e39702f978afab47";
+import { createCollapse } from "./nearterm-collapse.js?v=28d355409dd78b7b";
+import { createEcho } from "./nearterm-echo.js?v=28d355409dd78b7b";
 const board = document.querySelector("#near-board");
 window.aprLoad.when(board, "near-term", async () => {
   const copy = board.querySelector(".near-copy");
