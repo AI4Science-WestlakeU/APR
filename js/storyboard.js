@@ -1,4 +1,4 @@
-import { readFigure } from "./loop-figure.js?v=5ff222c77eb580fb";
+import { readFigure } from "./loop-figure.js?v=4438e8bafe5e613c";
 import { drawHatchFallback } from "./hatch-fallback.js";
 const clamp = (value) => Math.max(0, Math.min(1, value));
 const ease = (value) => value < 0.5 ? 4 * value ** 3 : 1 - (-2 * value + 2) ** 3 / 2;

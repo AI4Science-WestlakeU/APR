@@ -1,5 +1,5 @@
-import { mountStory } from "./storyboard.js?v=5ff222c77eb580fb";
-import { mountFigure } from "./loop-figure.js?v=5ff222c77eb580fb";
+import { mountStory } from "./storyboard.js?v=4438e8bafe5e613c";
+import { mountFigure } from "./loop-figure.js?v=4438e8bafe5e613c";
 window.aprLoad.when(document.querySelector("#storyboard"), "capabilities", mountStory).catch((error) => console.warn("Capability poster remains visible:", error));
 const section = document.querySelector("#agentic-loop");
 const view = section.querySelector(".loop-window");

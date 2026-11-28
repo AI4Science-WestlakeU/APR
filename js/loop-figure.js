@@ -1,4 +1,4 @@
-const figureURL = new URL("../assets/construction-loop-web.svg?v=5ff222c77eb580fb", import.meta.url);
+const figureURL = new URL("../assets/construction-loop-web.svg?v=4438e8bafe5e613c", import.meta.url);
 const figureRequests = /* @__PURE__ */ new Map();
 export function readFigure(url = figureURL) {
   const key = String(url);
