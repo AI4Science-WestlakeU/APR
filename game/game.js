@@ -1,5 +1,5 @@
-import { World } from "./sim.js?v=4438e8bafe5e613c";
-import { LEVELS } from "./levels.js?v=4438e8bafe5e613c";
+import { World } from "./sim.js?v=6c740a311f52f1dc";
+import { LEVELS } from "./levels.js?v=6c740a311f52f1dc";
 const INK = "#2c557b", DEEP = "#16324a", CREAM = "#f7f3e3", RED = "#ff6b57", GOLD = "#efd159";
 const PART = [247, 243, 227], YELLOW = [239, 209, 89], AMBER = [240, 150, 62], REDC = [226, 84, 62], LINE = [232, 226, 208];
 const $ = (id) => document.getElementById(id);

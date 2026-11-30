@@ -1,4 +1,4 @@
-import { createEcho } from "./nearterm-echo.js?v=4438e8bafe5e613c";
+import { createEcho } from "./nearterm-echo.js?v=6c740a311f52f1dc";
 const board = document.querySelector("#missions-board");
 window.aprLoad.when(board, "missions", () => {
   const copy = board.querySelector(".missions-copy");
